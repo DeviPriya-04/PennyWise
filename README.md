@@ -1,3 +1,4 @@
+![PennyWise Banner](1a8a6901-5b0e-47f3-94ad-fa9425e3c1c6.png)
 # PennyWise – Personal Finance Dashboard
 
 PennyWise is a personal finance management web application designed to help users track income, manage expenses, set monthly budgets, and monitor their financial activities through interactive charts.
